@@ -1,6 +1,3 @@
-Welcome to the anisotropy wiki!
-
-# Layout of repository
 
 ## timescramble
 
