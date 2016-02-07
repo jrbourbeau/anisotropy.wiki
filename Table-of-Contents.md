@@ -1,11 +1,17 @@
 
 ## timescramble
 
-**TimeScramble.cpp** &mdash; Computes the data, background, and local coordinate HEALPix maps of the cosmic ray arrival direction.
+**TimeScramble.cpp**
 
-**SimpleDST.h** & **SimpleDST.cc** &mdash; SimpleDST class used in `TimeScramble.cpp` to set up a TChain containing the information in data .root files.
+Computes the data, background, and local coordinate HEALPix maps of the cosmic ray arrival direction.
 
-**map_maker.py** &mdash; Runs `TimeScramble.cpp` with options in batch (will even submit jobs to HTCondor, if desired).
+**SimpleDST.h** & **SimpleDST.cc**
+
+SimpleDST class used in `TimeScramble.cpp` to set up a TChain containing the information in data .root files.
+
+**map_maker.py**
+
+Runs `TimeScramble.cpp` with options in batch (will even submit jobs to HTCondor, if desired).
 
 
 
