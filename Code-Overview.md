@@ -9,7 +9,7 @@ Computes the data, background, and local coordinate HEALPix maps of the cosmic r
 
 SimpleDST class used in `TimeScramble.cpp` to set up a TChain containing the information in data .root files.
 
-**map_maker.py**
+**mapMaker.py**
 
 Runs `TimeScramble.cpp` with options in batch (will even submit jobs to HTCondor, if desired).
 
@@ -17,6 +17,14 @@ Runs `TimeScramble.cpp` with options in batch (will even submit jobs to HTCondor
 
 ## mapfunctions
 
+**plotFITS.py**
+
+Plotting script. `plotFITS.py` plots HEALPix maps (.fits files) with a multitude of options. *Note:* many of the more complex features of this code (e.g. spherical harmonic fitting) are called from `mapFunctions.py`.
+
+
+**mapFunctions.py**
+
+Contains several functions that are related to manipulating HEALPix maps. This file acts as a place where many functions are centrally stored and then can be accessed by several other different scripts. In particular, `plotFITS.py` makes use of this file. 
 
 
 ## ShowerLLH
