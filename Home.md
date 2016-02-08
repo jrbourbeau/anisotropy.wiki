@@ -2,7 +2,7 @@
 
 The code in this repository is used to study the cosmic ray arrival direction anisotropy using the IceCube detector. 
 
-Check out the [Table of Contents](https://github.com/jrbourbeau/anisotropy/wiki/Table-of-Contents) to get started. 
+Check out the [Code overview](https://github.com/jrbourbeau/anisotropy/wiki/Table-of-Contents) page to get started. 
 
 
 <p align="center">
