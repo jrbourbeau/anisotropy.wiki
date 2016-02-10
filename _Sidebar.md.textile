@@ -2,5 +2,6 @@
 * "Code Overview":https://github.com/jrbourbeau/anisotropy/wiki/Code-Overview
 * How To Use
 ** "TimeScramble.cpp":https://github.com/jrbourbeau/anisotropy/wiki/How-to-use-TimeScramble.cpp
+** plotFITS.py
 * How It Works
 ** Time Scrambling Algorithm 
