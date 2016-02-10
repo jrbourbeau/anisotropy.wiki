@@ -1,0 +1,1 @@
+First things first, you'll need a .root data file to analyze. For a sample file, see `sample_data.root` in the repository.
