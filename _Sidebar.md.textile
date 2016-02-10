@@ -1,6 +1,6 @@
 * "Home":https://github.com/jrbourbeau/anisotropy/wiki
 * "Code Overview":https://github.com/jrbourbeau/anisotropy/wiki/Code-Overview
 * How To Use
-** TimeScramble.cpp
+** "TimeScramble.cpp":https://github.com/jrbourbeau/anisotropy/wiki/How-to-use-TimeScramble.cpp
 * How It Works
 ** Time Scrambling Algorithm 
