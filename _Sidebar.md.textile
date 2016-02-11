@@ -3,5 +3,6 @@
 * How To Use
 ** "TimeScramble.cpp":https://github.com/jrbourbeau/anisotropy/wiki/How-to-use-TimeScramble.cpp
 ** plotFITS.py
+** "mapMaker.py":https://github.com/jrbourbeau/anisotropy/wiki/How-to-use-mapMaker.py
 * How It Works
 ** Time Scrambling Algorithm 
