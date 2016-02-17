@@ -1,6 +1,10 @@
 **Purpose:** Run `TimeScramble.cpp` en masse (automatically submitted to HTCondor&mdash;if desired).
 
 
+*Note:* This code can submit jobs to HTCondor, thus it utilizes code in the [npx4](https://github.com/jrbourbeau/npx4) directory. Before running `mapMaker.py`, make sure these dependences are taken care of. 
+
+===
+
 `mapMaker.py` uses the [argparse module](https://docs.python.org/3/library/argparse.html) of the python standard library to manage command-line interfaces. A list of all possible options can be obtained by running `./mapMaker.py --help` in the command line. The code will output the following to your terminal:
 
 ```
@@ -41,4 +45,4 @@ optional arguments:
   --overwrite           Option to overwrite existing map files
 ```
 
-The `--config`, `--integrationtime`, `--method`, and `--outdir` options are the same as the corresponding options for `TimeScramble.cpp`
+The `--config`, `--integrationtime`, `--method`, and `--outdir` options are the same as the corresponding options for `TimeScramble.cpp`.
