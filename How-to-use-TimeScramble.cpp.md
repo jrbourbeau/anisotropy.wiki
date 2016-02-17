@@ -37,7 +37,7 @@ Implementing these options can be done via the command line, e.g.
 Second, the "outdir" options is the directory where the resulting .fits files will be saved, and the "outbase" options is the base name for the corresponding .fits maps. The "config" option is simply the detector configuration (e.g. IC86-2012, IT73, etc.). The "method" options specifies the coordinate system you would like the maps to be in. 
 
 
-At this point, you can run the time-scrambling code in batches (i.e. whatever files are specified in the batch file). However, there is a python script, [`mapMaker.py`](https://github.com/jrbourbeau/anisotropy/wiki/How-to-use-mapMaker.py) that will conveniently retrieve all the data files of a certain detector configuration, sort them up into batch files (you may specify how many .root files you would like in each batch file), and then submit each of these batch files to HTCondor automatically.  
+At this point, you can run the time-scrambling code in batches (i.e. whatever files are specified in the batch file). However, there is a python script, [`mapMaker.py`](https://github.com/jrbourbeau/anisotropy/wiki/How-to-use-mapMaker.py) that will conveniently retrieve all the data files of a specified detector configuration, sort them up into batch files (you may specify how many .root files you would like in each batch file), and then submit each of these batch files to HTCondor automatically.  
 
 
 Finally, you'll need some data to analyze. Specifically, a .root file containing IceCube/IceTop data. For a sample file, see `sample_data.root` in the timescramble directory.
