@@ -5,4 +5,4 @@
 ** "plotFITS.py":https://github.com/jrbourbeau/anisotropy/wiki/How-to-use-plotFITS.py
 ** "mapMaker.py":https://github.com/jrbourbeau/anisotropy/wiki/How-to-use-mapMaker.py
 * How It Works
-** Time Scrambling Algorithm 
+** "Time Scrambling Algorithm":https://github.com/jrbourbeau/anisotropy/wiki/Time-Scrambling
