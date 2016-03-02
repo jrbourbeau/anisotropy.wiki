@@ -24,12 +24,18 @@ Plotting script. `plotFITS.py` plots HEALPix maps (.fits files) with a multitude
 
 **mapFunctions.py**
 
-Contains several functions that are related to manipulating HEALPix maps. This file acts as a place where many functions are centrally stored and then can be accessed by several other different scripts. In particular, `plotFITS.py` makes use of this file. 
+Contains several functions used to manipulating HEALPix maps (e.g. masking, multipole fitting, etc). This file acts as a place where many functions are centrally stored and then can be accessed by several other different scripts. In particular, `plotFITS.py` makes use of this file.
 
 
 **proj1d.py**
 
-Something. 
+Something.
+
+
+**projFunctions.py**
+
+Contains several functions used for projecting maps. For instance, averaging a relative intensity map over declination to obtain relative intensity as a function of right-ascension.
+
 
 
 ## ShowerLLH
